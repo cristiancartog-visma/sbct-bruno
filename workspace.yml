@@ -1,0 +1,12 @@
+opencollection: 1.0.0
+info:
+  name: "sbct-bruno"
+  type: workspace
+
+collections:
+  - name: "sbct"
+    path: "collections/sbct"
+
+specs:
+
+docs: ''
