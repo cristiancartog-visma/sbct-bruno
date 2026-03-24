@@ -1,0 +1,17 @@
+info:
+  name: /demo
+  type: http
+  seq: 7
+
+http:
+  method: GET
+  url: http://localhost:8080/sample-app
+  headers:
+    - name: User-Agent
+      value: insomnia/11.0.2
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

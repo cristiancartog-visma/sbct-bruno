@@ -1,0 +1,30 @@
+info:
+  name: /plus/draftCustCompanies/search
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{url}}/plus/draftCustCompanies/search"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/10.1.1
+    - name: Authorization
+      value: Bearer {{token}}
+      disabled: true
+  body:
+    type: json
+    data: |-
+      {
+          "accCompanyId": "6",
+      		"ids": [4, 6],
+      		"stateIds": [2]
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

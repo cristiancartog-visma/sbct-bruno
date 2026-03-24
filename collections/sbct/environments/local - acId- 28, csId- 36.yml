@@ -1,0 +1,14 @@
+name: "local - acId: 28, csId: 36"
+variables:
+  - name: url
+    value: http://localhost:8080/conta/api
+  - name: admin_creds
+    value: c2JjdGFkbTpzYmN0YWRt
+  - name: user_creds
+    value: aW50LXRlc3QtdXNlckBnbWFpbC5jb206cGFzc3dvcmQ
+  - name: accId
+    value: "28"
+  - name: csId
+    value: "36"
+  - name: admin_token
+    value: eyJhbGciOiJIUzUxMiJ9.eyJpYXQiOjE3NzI1NTkxMjYsInN1YiI6InNiY3RhZG0iLCJpc3MiOiJzZXJ2ZXItY29udGEiLCJleHAiOjE3NzI2NDU1MjYsInYiOiIyIiwiaXNBZG1pbiI6dHJ1ZX0.5iumdzcHOM2g2pVgmTje06YzjZIU-LinxCVXh8ZexeSNIFciGVQhYPBZbe3H0PcqZhm3mHjn9jMuvKpnd0hkjw

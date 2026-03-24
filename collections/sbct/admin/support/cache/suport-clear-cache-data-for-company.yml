@@ -1,0 +1,26 @@
+info:
+  name: /suport/clear-cache-data-for-company
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{url}}/admin/support/ccdfcc"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/10.1.1
+  body:
+    type: json
+    data: |-
+      {
+      	"accCompanyId": 6,
+      	"custCompanyId": 27
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

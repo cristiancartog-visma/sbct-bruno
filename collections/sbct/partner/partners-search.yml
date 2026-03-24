@@ -1,0 +1,29 @@
+info:
+  name: /partners/search
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{url}}/partners/search"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/12.2.0
+    - name: Authorization
+      value: "{{token}}"
+  body:
+    type: json
+    data: |-
+      {
+          "accCompanyId": 6,
+          "custCompanyId": 27,
+      		"filter": {}
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,26 @@
+info:
+  name: /suport/ccdfpaca (clearCacheDataForPartnerAccountCreationAllowed)
+  type: http
+  seq: 7
+
+http:
+  method: POST
+  url: "{{url}}/admin/support/ccdfpaca"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/10.1.1
+  body:
+    type: json
+    data: |-
+      {
+      	"accCompanyId": 28,
+      	"custCompanyId": 36
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,19 @@
+info:
+  name: admin login
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{url}}/login/a"
+  headers:
+    - name: User-Agent
+      value: insomnia/10.1.1
+    - name: Authorization
+      value: Basic {{admin_creds}}
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

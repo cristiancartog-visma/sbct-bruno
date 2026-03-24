@@ -1,0 +1,36 @@
+info:
+  name: /reporting/fixedAssetRegister
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{url}}/reporting/fixedAssetRegister"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/12.3.0
+  body:
+    type: json
+    data: |-
+      
+      {
+          "accCompanyId": {{accId}},
+          "custCompanyId": {{csId}},
+          "id": "-1",
+          "filter": {
+              "fixedAssetClassName": null,
+              "name": "m1",
+              "timeFrameCommissioning": null,
+              "inventoryNumber": null,
+              "fixedAssetAccountId": null,
+              "fixedAssetAccount": null
+          }
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

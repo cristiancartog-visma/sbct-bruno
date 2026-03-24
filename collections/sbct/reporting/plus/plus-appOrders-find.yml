@@ -1,0 +1,26 @@
+info:
+  name: /plus/appOrders/find
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{url}}/plus/appOrders/find"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/12.4.0
+  body:
+    type: json
+    data: |-
+      {
+      	"accCompanyId": 6,
+      	"id": 13
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

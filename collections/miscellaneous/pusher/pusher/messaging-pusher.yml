@@ -1,0 +1,21 @@
+info:
+  name: /messaging/pusher
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8900/messaging/publish
+  headers:
+    - name: User-Agent
+      value: insomnia/11.0.2
+  params:
+    - name: count
+      value: "20"
+      type: query
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

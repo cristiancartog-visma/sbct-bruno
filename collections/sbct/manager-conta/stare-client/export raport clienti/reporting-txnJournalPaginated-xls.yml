@@ -1,0 +1,30 @@
+info:
+  name: /reporting/txnJournalPaginated/xls
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{url}}/reporting/txnJournalPaginated/xls"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/10.1.1
+  body:
+    type: json
+    data: |-
+      {
+      	"accCompanyId": "6",
+        "custCompanyId": "2",
+      	"filter": {
+      		"startDate": "2024-10-01T00:00:00.000",
+      		"endDate": "2024-11-07T23:59:59.999"
+      	}
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

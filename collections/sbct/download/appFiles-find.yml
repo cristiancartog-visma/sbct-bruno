@@ -1,0 +1,27 @@
+info:
+  name: /appFiles/find
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{url}}/appFiles/find"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/10.3.0
+  body:
+    type: json
+    data: |-
+      {
+      	"accCompanyId": {{accId}},
+      	"custCompanyId": {{csId}},
+      	"id": 23
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

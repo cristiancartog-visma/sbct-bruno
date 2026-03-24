@@ -1,0 +1,28 @@
+info:
+  name: /api/import - 3333
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{url}}/api/revisal/import"
+  headers:
+    - name: Content-Type
+      value: multipart/form-data
+    - name: User-Agent
+      value: insomnia/10.1.1
+  body:
+    type: multipart-form
+    data:
+      - name: ""
+        type: text
+        value: ""
+      - name: attachment
+        type: text
+        value: ""
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

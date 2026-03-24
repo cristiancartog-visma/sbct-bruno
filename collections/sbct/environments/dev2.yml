@@ -1,0 +1,8 @@
+name: dev2
+variables:
+  - name: url
+    value: https://conta-dev2-api.smartbill.ro/conta/api
+  - name: admin_creds
+    value: anVzdE9uZTotPzU5ITgqXS9CZF41QTIxb34zdQ==
+  - name: admin_token
+    value: eyJhbGciOiJIUzUxMiJ9.eyJpYXQiOjE3MzM5MTEwOTYsInN1YiI6Imp1c3RPbmUiLCJpc3MiOiJzZXJ2ZXItY29udGEiLCJleHAiOjE3MzM5MTExMjYsInYiOiIyIiwiaXNBZG1pbiI6dHJ1ZX0.Rb66QtSKc3YrZ5H4gjGxin8a76OxWVAOtG1wljwVe3O4iyR13nKKZ3yUKuNetp2iIz7Qg0LcjXwSarxqNpH5Ag

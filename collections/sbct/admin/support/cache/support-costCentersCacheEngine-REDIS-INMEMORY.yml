@@ -1,0 +1,22 @@
+info:
+  name: /support/costCentersCacheEngine/REDIS|INMEMORY
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: "{{url}}/admin/support/costCentersCacheEngine/redis"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/11.2.0
+  body:
+    type: json
+    data: ""
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

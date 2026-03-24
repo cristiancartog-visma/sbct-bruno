@@ -1,0 +1,35 @@
+info:
+  name: /reporting/plus/clientDocumentsSummary_1
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: "{{url}}/reporting/plus/clientDocumentsSummary "
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/10.1.1
+    - name: Authorization
+      value: Bearer {{token}}
+      disabled: true
+  body:
+    type: json
+    data: |-
+      {
+          "accCompanyId": "6",
+          "custCompanyId": null,
+          "id": "-1",
+          "filter": {
+              "type": "ID",
+              "query": "",
+      				"clientStateIds": [1, 3]
+          }
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

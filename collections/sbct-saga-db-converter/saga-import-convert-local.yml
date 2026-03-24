@@ -1,0 +1,21 @@
+info:
+  name: /saga/import/convert-local
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{url}}/saga/import/convert-local"
+  headers:
+    - name: User-Agent
+      value: insomnia/10.3.0
+  params:
+    - name: ticket
+      value: "0001"
+      type: query
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

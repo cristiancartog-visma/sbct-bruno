@@ -1,0 +1,17 @@
+info:
+  name: /diagnostics
+  type: http
+  seq: 8
+
+http:
+  method: GET
+  url: http://localhost:8000/v1/diagnostics
+  headers:
+    - name: User-Agent
+      value: insomnia/11.0.2
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

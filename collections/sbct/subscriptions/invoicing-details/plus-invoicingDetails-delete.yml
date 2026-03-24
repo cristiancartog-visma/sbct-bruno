@@ -1,0 +1,26 @@
+info:
+  name: /plus/invoicingDetails/delete
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: "{{url}}/plus/invoicingDetails/delete"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/12.3.1
+  body:
+    type: json
+    data: |-
+      {
+      	"id": 668,
+      	"accCompanyId": 6
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

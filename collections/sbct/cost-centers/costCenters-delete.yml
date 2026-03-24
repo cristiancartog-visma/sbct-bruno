@@ -1,0 +1,29 @@
+info:
+  name: /costCenters/delete
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: "{{url}}/costCenters/delete"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/11.4.0
+    - name: Authorization
+      value: "{{token}}"
+  body:
+    type: json
+    data: |-
+      {
+      	"accCompanyId":"6",
+      	"custCompanyId":"27",
+      	"id": "48"
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

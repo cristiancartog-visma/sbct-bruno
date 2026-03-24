@@ -1,0 +1,29 @@
+info:
+  name: /deleteCustCompany
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{url}}/admin/deleteCustCompany"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/10.3.1
+  body:
+    type: json
+    data: |-
+      {
+      	"password": "admin",
+      	"removeAccountPassword": "qqw",
+      	"userId": 15,
+      	"accCompanyId": 6,
+      	"custCompanyId": 123
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,36 @@
+info:
+  name: /reporting/plus/appOrdersReport - real
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{url}}/reporting/plus/appOrdersReport"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/12.4.0
+  body:
+    type: json
+    data: |-
+      {
+      	"accCompanyId":"6",
+      	"custCompanyId":null,
+      	"id":"-1",
+      	"filter": { 
+      		"type":"ID",
+      		"query":"",
+      		"documentNumber":"1234",
+      		"appOrderStatusIds":["1","2","3","4"],
+      		"documentStatus":"proforma",
+      		"startDate":"2026-01-01T00:00:00.000",
+      		"endDate":"2026-12-31T23:59:59.999"
+      	}
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,6 @@
+name: local
+variables:
+  - name: url
+    value: http://localhost:8002
+  - name: actuatorurl
+    value: http://localhost:7002/actuator

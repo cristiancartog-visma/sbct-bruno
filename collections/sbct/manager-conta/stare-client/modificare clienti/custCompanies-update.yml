@@ -1,0 +1,66 @@
+info:
+  name: /custCompanies/update
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{url}}/custCompanies/update"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/10.1.1
+    - name: Authorization
+      value: Bearer {{token}}
+      disabled: true
+  body:
+    type: json
+    data: |-
+      {
+                  "accCompanyId": "6",
+                  "custCompanyId": "2",
+                  "id": "2",
+                  "bankId": null,
+                  "completed": null,
+                  "name": "SC Gogoasa SRL",
+                  "cif": "9999",
+                  "cifDisplay": "9999",
+                  "cifIntracomunitar": null,
+                  "regCom": null,
+                  "address": null,
+                  "description": null,
+                  "city": null,
+                  "county": null,
+                  "street": "aaaa",
+                  "country": null,
+                  "orgType": "0",
+                  "caen": null,
+                  "phone": null,
+                  "fax": null,
+                  "email": null,
+                  "www": null,
+                  "other": null,
+                  "vatPayer": true,
+                  "tvaLaIncasare": false,
+                  "inHouse": null,
+                  "payingCompany": null,
+                  "trialSubscription": null,
+                  "validationDate": null,
+                  "administrator": null,
+                  "imputernicit": null,
+                  "capitalSocial": null,
+                  "iban": null,
+                  "createdAt": "2024-10-03T11:03:17.633",
+                  "deleted": false,
+                  "stateId": 1,
+                  "stateNotes": "l-am reziliat",
+                  "updatedAt": "2024-11-08T14:09:05.033",
+                  "bank": null
+              }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

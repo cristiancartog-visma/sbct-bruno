@@ -1,0 +1,33 @@
+info:
+  name: /reporting/plus/clientReportsRegistry
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{url}}/reporting/plus/clientReportsRegistry"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/10.1.1
+  body:
+    type: json
+    data: |
+      {
+      		"accCompanyId": "6",
+      		"custCompanyId": null,
+      		"filter": {
+      				"type": "ID",
+      				"query": "",			
+      				"clientStateIds": [1, 3],
+      				"year": 2024,
+      				"month": 10
+      		}
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

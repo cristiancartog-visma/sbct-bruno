@@ -1,0 +1,34 @@
+info:
+  name: /accCompanies/create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{url}}/accCompanies/create"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/12.4.0
+  body:
+    type: json
+    data: |-
+      {
+          "inHouse": false,
+          "usesContaPlus": true,
+          "usesContaPlusPlus": true,
+          "requiresCustCompanies": true,
+          "hasToDecideOnPlusPlusTestMode": false,
+          "onboardingFlowIdentifier": "accounting",
+          "cif": "999111",
+          "name": "NOVA S.R.L.",
+          "vatPayer": true,
+          "orgType": "0"
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

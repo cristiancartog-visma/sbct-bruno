@@ -1,0 +1,10 @@
+name: dev4
+variables:
+  - name: url
+    value: https://conta-dev4-api.smartbill.ro/conta/api
+  - name: admin_creds
+    value: anVzdE9uZTotPzU5ITgqXS9CZF41QTIxb34zdQ==
+  - name: admin_token
+    value: eyJhbGciOiJIUzUxMiJ9.eyJpYXQiOjE3NDQ2MzQ3MTQsInN1YiI6Imp1c3RPbmUiLCJpc3MiOiJzZXJ2ZXItY29udGEiLCJleHAiOjE3NDQ2MzQ3NDQsInYiOiIyIiwiaXNBZG1pbiI6dHJ1ZX0.D8DtONJv6sNiQEzOWmCNWHeauVheZxlS50lfdLj-zgTb0quP1Lv_w2Djx_-Foa-i4P98jcOJYXoNvHt_EaufSA
+  - name: token
+    value: eyJhbGciOiJIUzUxMiJ9.eyJqdGkiOiIyNTkiLCJpYXQiOjE3NDE5NTg0NzAsInN1YiI6ImNyaXN0aWFuLmNhcnRvZ0B2aXNtYS5jb20iLCJpc3MiOiJzZXJ2ZXItY29udGEiLCJleHAiOjE3NDI4MjI0NzAsInYiOiIyIiwiaXNSZWd1bGFyVXNlciI6dHJ1ZX0.1_kBdOfWDAvgEqlhs2zO7CNg3ig1wDIcUzWWuqq_g-6iBZoykenP3W8FDbAn_m_7gxPcorP989fHmJgXc1PGYA

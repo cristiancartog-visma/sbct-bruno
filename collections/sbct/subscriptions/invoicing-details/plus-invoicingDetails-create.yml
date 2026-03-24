@@ -1,0 +1,36 @@
+info:
+  name: /plus/invoicingDetails/create
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{url}}/plus/invoicingDetails/create"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/12.3.1
+  body:
+    type: json
+    data: |-
+      {
+      	"accCompanyId": "6",
+        "cif": "3333",
+        "name": "Test Company 3333",
+        "regCom": "test reg 01",
+        "city": "Sibiu",
+        "county": "Sibiu",
+        "countryId": "182",
+        "address": "Str Ocnei, nr 1",
+        "phone": "0720123456",
+        "email": "xulescu@visma.com",
+        "contactPerson": "xulescu",
+        "vatPayer": false
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

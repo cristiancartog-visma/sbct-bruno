@@ -1,0 +1,31 @@
+info:
+  name: /costCenters/update
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{url}}/costCenters/update"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/11.4.0
+    - name: Authorization
+      value: "{{token}}"
+  body:
+    type: json
+    data: |-
+      {
+      	"id": 48,
+      	"accCompanyId":"6",
+      	"custCompanyId":"27",
+      	"name": "ppp u",
+      	"description": "ppp u desc"
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,31 @@
+info:
+  name: New Request
+  type: http
+  seq: 10
+
+http:
+  method: POST
+  url: https://raportare.ceccar.ro/api/search
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/12.1.0
+  body:
+    type: json
+    data: |-
+      {
+      	"page":3,
+      	"membersType":"persons",
+      	"memberLastName":"",
+      	"memberFirstName":"",
+      	"memberRegNumber":"",
+      	"memberRegion":null,
+      	"memberCurrentYearVisa":null
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

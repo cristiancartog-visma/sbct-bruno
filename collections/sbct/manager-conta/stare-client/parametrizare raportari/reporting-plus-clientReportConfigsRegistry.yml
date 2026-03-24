@@ -1,0 +1,49 @@
+info:
+  name: /reporting/plus/clientReportConfigsRegistry
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{url}}/reporting/plus/clientReportConfigsRegistry"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/10.1.1
+  body:
+    type: json
+    data: |
+      {
+      		"accCompanyId": "6",
+      		"custCompanyId": null,
+      		"id": "-1",
+      		"filter": {
+      				"type": "ID",
+      				"query": "",
+      				"clientStateIds": [2, 3],
+      				"month": "10",
+      				"year": "2024",
+      				"columns": {
+      						"select": true,
+      						"client": true,
+      						"payrolls": true,
+      						"incomeFlyers": true,
+      						"stateAmountsDue": true,
+      						"accountsBalance": true,
+      						"indicators": true,
+      						"otherDocuments": false,
+      						"balanceSheet": false,
+      						"comments": true,
+      						"actions": true
+      				},
+      				"startDate": "2024-10-01T00:00:00.000",
+      				"endDate": "2024-11-18T23:59:59.999"
+      		}
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

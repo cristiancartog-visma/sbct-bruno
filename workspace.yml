@@ -4,6 +4,14 @@ info:
   type: workspace
 
 collections:
+  - name: "miscellaneous"
+    path: "collections/miscellaneous"
+  - name: "sbct-revisal-importer"
+    path: "collections/sbct-revisal-importer"
+  - name: "sbct-saga-db-converter"
+    path: "collections/sbct-saga-db-converter"
+  - name: "sbct 1"
+    path: "collections/sbct 1"
   - name: "sbct"
     path: "collections/sbct"
 

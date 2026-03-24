@@ -1,0 +1,26 @@
+info:
+  name: /users_1
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: "{{url}}/users"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/10.1.1
+  body:
+    type: json
+    data: |-
+      {
+      	"firstName": "John",
+      	"lastName": "Wayne"
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

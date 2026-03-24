@@ -1,0 +1,32 @@
+info:
+  name: /plus/clients/search
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{url}}/plus/clients/search"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/10.1.1
+  body:
+    type: json
+    data: |-
+      {
+      		"accCompanyId": "6",
+      		"custCompanyId": null,
+      		"id": "4",
+      		"filter": {
+      				"type": "ID",
+      				"query": "",
+      				"stateIds": [1, 2]
+      		}
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

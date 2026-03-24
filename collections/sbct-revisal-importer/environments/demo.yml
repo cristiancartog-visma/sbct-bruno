@@ -1,0 +1,6 @@
+name: demo
+variables:
+  - name: url
+    value: http://10.1.0.192:8080/revisal
+  - name: actuatorUrl
+    value: http://localhost:7272/actuator

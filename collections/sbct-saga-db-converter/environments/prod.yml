@@ -1,0 +1,6 @@
+name: prod
+variables:
+  - name: url
+    value: http://10.1.0.127:8080
+  - name: actuatorurl
+    value: http://10.1.0.127:7272/actuator

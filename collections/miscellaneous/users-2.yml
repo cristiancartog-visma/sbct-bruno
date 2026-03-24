@@ -1,0 +1,28 @@
+info:
+  name: /users/2
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: "{{url}}/users/1"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/10.1.1
+  body:
+    type: json
+    data: |-
+      {
+      	"id": 2,
+      	"firstName": "Harry",
+      	"lastName": "Potter2",
+      	"uri": "/user-management/2"
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

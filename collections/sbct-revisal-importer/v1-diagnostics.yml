@@ -1,0 +1,17 @@
+info:
+  name: /v1/diagnostics
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{url}}/v1/diagnostics"
+  headers:
+    - name: User-Agent
+      value: insomnia/10.2.0
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

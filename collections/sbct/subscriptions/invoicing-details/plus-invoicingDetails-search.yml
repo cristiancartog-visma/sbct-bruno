@@ -1,0 +1,25 @@
+info:
+  name: /plus/invoicingDetails/search
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{url}}/plus/invoicingDetails/search"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/12.3.1
+  body:
+    type: json
+    data: |
+      {
+      	"accCompanyId": {{accId}}
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

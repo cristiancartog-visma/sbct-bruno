@@ -1,0 +1,28 @@
+info:
+  name: /custCompanies/search
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{url}}/custCompanies/search"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/10.1.1
+  body:
+    type: json
+    data: |
+      {
+      		"accCompanyId": "6",
+      		"filter": {
+      				"stateIds": [4, 1]
+      		}
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

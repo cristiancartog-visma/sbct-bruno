@@ -1,0 +1,61 @@
+info:
+  name: /partners/create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{url}}/partners/create"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/12.2.0
+    - name: Authorization
+      value: "{{token}}"
+  body:
+    type: json
+    data: |-
+      {
+          "id": null,
+          "completed": null,
+          "accCompanyId": 6,
+          "custCompanyId": 27,
+          "commonId": null,
+          "version": null,
+          "lastVersion": null,
+          "latest": false,
+          "validFrom": "2026-01-10T17:23:16.171",
+          "validTo": null,
+          "addVersion": true,
+          "name": "Test Partner",
+          "description": null,
+          "cif": "9999",
+          "cifDisplay": null,
+          "vatPayer": true,
+          "tvaLaIncasare": true,
+          "activFiscal": true,
+          "splitTva": false,
+          "txnLocationId": null,
+          "partnerCode": null,
+          "regCom": null,
+          "caen": null,
+          "street": null,
+          "county": "Sibiu",
+          "city": null,
+          "country": "Romania",
+          "bank": null,
+          "iban": "RO49AAAA1B31007593840000",
+          "ibansList": null,
+          "contactName": null,
+          "contactEmail": null,
+          "contactPhone": null,
+          "errorCode": null,
+          "updatedAt": null
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

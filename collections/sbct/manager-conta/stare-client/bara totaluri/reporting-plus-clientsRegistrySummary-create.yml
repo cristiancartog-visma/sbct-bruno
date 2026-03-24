@@ -1,0 +1,28 @@
+info:
+  name: /reporting/plus/clientsRegistrySummary/create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{url}}/reporting/plus/clientsRegistrySummaries/create"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/10.1.1
+    - name: Authorization
+      value: Bearer {{token}}
+      disabled: true
+  body:
+    type: json
+    data: |-
+      {
+         "accCompanyId": "6"
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

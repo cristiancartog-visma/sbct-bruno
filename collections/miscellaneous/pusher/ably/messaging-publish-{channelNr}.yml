@@ -1,0 +1,21 @@
+info:
+  name: /messaging/publish/{channelNr}
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:8900/messaging/ably/2
+  headers:
+    - name: User-Agent
+      value: insomnia/11.0.2
+  params:
+    - name: count
+      value: "3"
+      type: query
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

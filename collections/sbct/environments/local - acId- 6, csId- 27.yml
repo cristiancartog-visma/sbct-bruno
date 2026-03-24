@@ -1,0 +1,16 @@
+name: "local - acId: 6, csId: 27"
+variables:
+  - name: url
+    value: http://localhost:8080/conta/api
+  - name: admin_creds
+    value: c2JjdGFkbTpzYmN0YWRt
+  - name: user_creds
+    value: Y3Jpc3RpYW4uY2FydG9nQHZpc21hLmNvbTpVc2VydXNlcjEu
+  - name: token
+    value: eyJhbGciOiJIUzUxMiJ9.eyJqdGkiOiI4MDQiLCJpYXQiOjE3NzQyOTM3MTEsInN1YiI6ImNyaXN0aWFuLmNhcnRvZ0B2aXNtYS5jb20iLCJpc3MiOiJzZXJ2ZXItY29udGEiLCJleHAiOjE3NzUxNTc3MTEsInYiOiIyIiwiaXNSZWd1bGFyVXNlciI6dHJ1ZX0.fZwAa_OSLJ0bjy2yA92yVBxpoGTuoJppuU3jS7PEvL-K8L0AxwufJl3DRp0QRUUmx2f7py_9eslD2emeTHLaaQ
+  - name: accId
+    value: "6"
+  - name: csId
+    value: "27"
+  - name: admin_token
+    value: eyJhbGciOiJIUzUxMiJ9.eyJpYXQiOjE3NzM0MTEzMTgsInN1YiI6InNiY3RhZG0iLCJpc3MiOiJzZXJ2ZXItY29udGEiLCJleHAiOjE3NzM0OTc3MTgsInYiOiIyIiwiaXNBZG1pbiI6dHJ1ZX0.bUG55b7zdf0cSbYWzFb2y3rFrxwvFhherVV6NunQomw8_Ft76WUapbOG-HPTXWtxphIXwPqr9N8jn6xIo3RyYw

@@ -1,0 +1,33 @@
+info:
+  name: /api/validate - 9999
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{url}}/api/revisal/validate"
+  headers:
+    - name: Content-Type
+      value: multipart/form-data
+    - name: User-Agent
+      value: insomnia/10.1.1
+  body:
+    type: multipart-form
+    data:
+      - name: request
+        type: text
+        value: |-
+          {
+          		"id": "DBF9FA598CC3FA4D9CFBAC7E00B10F38",
+          		"cif": "9999",
+          		"parentCif": null
+          }
+      - name: attachment
+        type: text
+        value: ""
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,29 @@
+info:
+  name: /support/addMissingExchangeRates
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{url}}/admin/support/addMissingExchangeRates"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/11.2.0
+  body:
+    type: json
+    data: |-
+      {
+      	"currencySymbol": "HUF",
+      	"interval": {
+          "startDate": "2025-01-01T00:00:00.000",
+          "endDate": "2025-08-31T00:00:00.000"
+        }
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,28 @@
+info:
+  name: /inventoryItems/import
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{url}}/inventoryItems/import"
+  headers:
+    - name: Content-Type
+      value: multipart/form-data
+    - name: User-Agent
+      value: insomnia/12.2.0
+  body:
+    type: multipart-form
+    data:
+      - name: attachment
+        type: text
+        value: ""
+      - name: request
+        type: text
+        value: '{"accCompanyId": {{accId}}, "custCompanyId": {{csId}}}'
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

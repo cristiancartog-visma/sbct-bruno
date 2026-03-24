@@ -1,0 +1,54 @@
+info:
+  name: /plus/draftCustCompanies/update
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{url}}/plus/draftCustCompanies/update"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/10.1.1
+    - name: Authorization
+      value: Bearer {{token}}
+      disabled: true
+  body:
+    type: json
+    data: |-
+      {
+                  "accCompanyId": "6",
+                  "custCompanyId": null,
+                  "id": "4",
+                  "cif": "888888",
+                  "cifDisplay": null,
+                  "cifIntracomunitar": null,
+                  "regCom": null,
+                  "name": "Ciorna 1",
+                  "description": null,
+                  "address": null,
+                  "city": null,
+                  "county": null,
+                  "street": null,
+                  "country": null,
+                  "orgType": null,
+                  "caen": null,
+                  "phone": null,
+                  "fax": null,
+                  "email": null,
+                  "www": null,
+                  "other": null,
+                  "iban": null,
+                  "bank": null,
+                  "stateId": 2,
+                  "stateNotes": "activam",
+                  "additionalData": {},
+                  "capitalSocial": "1213"
+              }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,17 @@
+info:
+  name: /admin/support/clearStaleReportCachedData
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: "{{url}}/admin/support/clearStaleReportCachedData"
+  headers:
+    - name: User-Agent
+      value: insomnia/11.3.0
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

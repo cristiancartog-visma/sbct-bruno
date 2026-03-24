@@ -1,0 +1,22 @@
+info:
+  name: /suport/startAccountCachePruning
+  type: http
+  seq: 8
+
+http:
+  method: POST
+  url: "{{url}}/admin/support/startAccountCachePruning"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: User-Agent
+      value: insomnia/10.1.1
+  body:
+    type: json
+    data: '"PT240H"'
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
