@@ -9,14 +9,12 @@ http:
   headers:
     - name: Content-Type
       value: application/json
-    - name: User-Agent
-      value: insomnia/11.2.0
   body:
     type: json
     data: |-
       {
-      	"currencySymbol": "HUF",
-      	"interval": {
+        "currencySymbol": "HUF",
+        "interval": {
           "startDate": "2025-01-01T00:00:00.000",
           "endDate": "2025-08-31T00:00:00.000"
         }

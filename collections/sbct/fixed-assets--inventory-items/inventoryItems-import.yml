@@ -9,8 +9,6 @@ http:
   headers:
     - name: Content-Type
       value: multipart/form-data
-    - name: User-Agent
-      value: insomnia/12.2.0
   body:
     type: multipart-form
     data:

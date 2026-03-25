@@ -6,9 +6,6 @@ info:
 http:
   method: POST
   url: "{{url}}/admin/mk/ldar"
-  headers:
-    - name: User-Agent
-      value: insomnia/12.0.0
 
 settings:
   encodeUrl: true

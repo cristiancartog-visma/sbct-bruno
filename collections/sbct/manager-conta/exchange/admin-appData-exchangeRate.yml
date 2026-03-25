@@ -9,16 +9,14 @@ http:
   headers:
     - name: Content-Type
       value: application/json
-    - name: User-Agent
-      value: insomnia/11.4.0
   body:
     type: json
     data: |-
       {
-      	"accCompanyId": {{accId}},
-      	"custCompanyId" :{{csId}},
-      	"currencyId":"12",
-      	"dateOfInterest":"2025-07-31T00:00:00.000"
+        "accCompanyId": {{accId}},
+        "custCompanyId" :{{csId}},
+        "currencyId":"12",
+        "dateOfInterest":"2025-07-31T00:00:00.000"
       }
 
 settings:

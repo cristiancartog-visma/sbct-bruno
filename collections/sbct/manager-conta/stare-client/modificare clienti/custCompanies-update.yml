@@ -9,11 +9,8 @@ http:
   headers:
     - name: Content-Type
       value: application/json
-    - name: User-Agent
-      value: insomnia/10.1.1
     - name: Authorization
       value: Bearer {{token}}
-      disabled: true
   body:
     type: json
     data: |-

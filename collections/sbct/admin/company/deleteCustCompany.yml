@@ -9,17 +9,15 @@ http:
   headers:
     - name: Content-Type
       value: application/json
-    - name: User-Agent
-      value: insomnia/10.3.1
   body:
     type: json
     data: |-
       {
-      	"password": "admin",
-      	"removeAccountPassword": "qqw",
-      	"userId": 15,
-      	"accCompanyId": 6,
-      	"custCompanyId": 123
+        "password": "admin",
+        "removeAccountPassword": "qqw",
+        "userId": 15,
+        "accCompanyId": 6,
+        "custCompanyId": 123
       }
 
 settings:

@@ -9,21 +9,19 @@ http:
   headers:
     - name: Content-Type
       value: application/json
-    - name: User-Agent
-      value: insomnia/12.3.1
   body:
     type: json
     data: |-
       {
-      	"accCompanyId": 6,
-      	"custCompanyId": 28,
-      	"subscriptionIds": [6],
-      	"invoicingDetailsId": 112313123213,
-      	"invoicingDetailsTypeId": 1,
-      	"paymentType": 1,
-      	"triggerTimeUnitTypeId": 2,
-      	"recurrenceTimeQuantity": 3,
-      	"subscriptionQuantity": 2
+        "accCompanyId": 6,
+        "custCompanyId": 28,
+        "subscriptionIds": [6],
+        "invoicingDetailsId": 112313123213,
+        "invoicingDetailsTypeId": 1,
+        "paymentType": 1,
+        "triggerTimeUnitTypeId": 2,
+        "recurrenceTimeQuantity": 3,
+        "subscriptionQuantity": 2
       }
 
 settings:

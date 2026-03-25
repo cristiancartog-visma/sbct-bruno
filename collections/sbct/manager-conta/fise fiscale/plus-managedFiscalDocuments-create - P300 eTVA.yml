@@ -9,10 +9,8 @@ http:
   headers:
     - name: Content-Type
       value: multipart/form-data
-    - name: User-Agent
-      value: insomnia/10.0.0
     - name: Authorization
-      value: Bearer eyJhbGciOiJIUzUxMiJ9.eyJqdGkiOiIyIiwiaWF0IjoxNzI3OTY1Njg2LCJzdWIiOiJjcmlzdGlhbi5jYXJ0b2dAdmlzbWEuY29tIiwiaXNzIjoic2VydmVyLWNvbnRhIiwiZXhwIjoxNzI4ODI5Njg2LCJ2IjoiMiIsImlzUmVndWxhclVzZXIiOnRydWV9.rdGzj0Lstr7V6ySiGBVSypDYtm-GpkD9rg85xPt6f36DhQLhMprXenRC7rN_MRGgkUDSNKeIqAfcSI45oRc7Jw
+      value: Bearer {{token}}
   body:
     type: multipart-form
     data:

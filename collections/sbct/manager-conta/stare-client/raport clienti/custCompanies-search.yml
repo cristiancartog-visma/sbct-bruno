@@ -9,24 +9,22 @@ http:
   headers:
     - name: Content-Type
       value: application/json
-    - name: User-Agent
-      value: insomnia/10.1.1
     - name: Authorization
       value: Bearer {{token}}
   body:
     type: json
     data: |
       {
-      		"accCompanyId": "6",
-      		"custCompanyId": null,
-      		"filter": {
-      				"type": "ID",
-      				"query": "",
-      				"ids": [4, 5],
-      				"stateIds": ["2"],
-      				"startDate": "2024-10-01T00:00:00.000",
-      				"endDate": "2024-11-07T23:59:59.999"
-      		}
+          "accCompanyId": "6",
+          "custCompanyId": null,
+          "filter": {
+              "type": "ID",
+              "query": "",
+              "ids": [4, 5],
+              "stateIds": ["2"],
+              "startDate": "2024-10-01T00:00:00.000",
+              "endDate": "2024-11-07T23:59:59.999"
+          }
       }
 
 settings:

@@ -9,19 +9,17 @@ http:
   headers:
     - name: Content-Type
       value: application/json
-    - name: User-Agent
-      value: insomnia/11.4.0
     - name: Authorization
       value: "{{token}}"
   body:
     type: json
     data: |-
       {
-      	"id": 48,
-      	"accCompanyId":"6",
-      	"custCompanyId":"27",
-      	"name": "ppp u",
-      	"description": "ppp u desc"
+        "id": 48,
+        "accCompanyId":"6",
+        "custCompanyId":"27",
+        "name": "ppp u",
+        "description": "ppp u desc"
       }
 
 settings:

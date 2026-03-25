@@ -6,9 +6,6 @@ info:
 http:
   method: GET
   url: "{{url}}/dbm/info"
-  headers:
-    - name: User-Agent
-      value: insomnia/10.1.1
 
 settings:
   encodeUrl: true

@@ -9,16 +9,14 @@ http:
   headers:
     - name: Content-Type
       value: application/json
-    - name: User-Agent
-      value: insomnia/10.1.1
   body:
     type: json
     data: |
       {
-      		"accCompanyId": "6",
-      		"filter": {
-      				"stateIds": [4, 1]
-      		}
+          "accCompanyId": "6",
+          "filter": {
+              "stateIds": [4, 1]
+          }
       }
 
 settings:

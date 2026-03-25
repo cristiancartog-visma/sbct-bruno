@@ -9,14 +9,12 @@ http:
   headers:
     - name: Content-Type
       value: application/json
-    - name: User-Agent
-      value: insomnia/12.3.1
   body:
     type: json
     data: |-
       {
-      	"id": "1",
-      	"accCompanyId": "6",
+        "id": "1",
+        "accCompanyId": "6",
         "cif": "5555",
         "name": "Test Company",
         "regCom": "test reg 01",

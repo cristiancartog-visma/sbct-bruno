@@ -6,9 +6,6 @@ info:
 http:
   method: GET
   url: "{{actuatorUrl}}/health"
-  headers:
-    - name: User-Agent
-      value: insomnia/11.0.2
 
 settings:
   encodeUrl: true

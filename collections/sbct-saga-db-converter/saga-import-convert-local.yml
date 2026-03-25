@@ -6,9 +6,6 @@ info:
 http:
   method: POST
   url: "{{url}}/saga/import/convert-local"
-  headers:
-    - name: User-Agent
-      value: insomnia/10.3.0
   params:
     - name: ticket
       value: "0001"

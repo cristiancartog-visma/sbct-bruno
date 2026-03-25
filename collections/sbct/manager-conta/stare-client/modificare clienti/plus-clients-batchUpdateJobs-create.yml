@@ -9,39 +9,37 @@ http:
   headers:
     - name: Content-Type
       value: application/json
-    - name: User-Agent
-      value: insomnia/10.1.1
     - name: Authorization
       value: Bearer {{token}}
   body:
     type: json
     data: |-
       {
-      	"accCompanyId": 6,
-      	"payload": {
-      		"clients": [
-      			{ 
-      					"custCompanyId": 2,
-      					"custCompanyTypeId": 1
-      			},
-      			{
-      					"custCompanyId": 3,
-      					"custCompanyTypeId": 1
-      			},
-      			{
-      					"custCompanyId": 4,
-      					"custCompanyTypeId": 1
-      			},
-      			{
-      					"custCompanyId": 5,
-      					"custCompanyTypeId": 1
-      			}
-      		],
-      		"updatedProperties": {
-      			"stateId": 4,
-      			"stateNotes": "ccc"
-      		}
-      	}
+        "accCompanyId": 6,
+        "payload": {
+          "clients": [
+            { 
+                "custCompanyId": 2,
+                "custCompanyTypeId": 1
+            },
+            {
+                "custCompanyId": 3,
+                "custCompanyTypeId": 1
+            },
+            {
+                "custCompanyId": 4,
+                "custCompanyTypeId": 1
+            },
+            {
+                "custCompanyId": 5,
+                "custCompanyTypeId": 1
+            }
+          ],
+          "updatedProperties": {
+            "stateId": 4,
+            "stateNotes": "ccc"
+          }
+        }
       }
 
 settings:
